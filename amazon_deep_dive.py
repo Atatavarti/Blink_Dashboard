@@ -302,7 +302,7 @@ def load_tab3():
 st.markdown("""
 <div class='amz-topbar'>
   <div class='amz-logo'>amazon<span>.</span></div>
-  <div class='amz-title'>Blink &nbsp;·&nbsp; Home Security &nbsp;·&nbsp; Category Intelligence</div>
+  <div class='amz-title'>Blink &nbsp;·&nbsp; Home Security &nbsp;·&nbsp; Category Intelligence &nbsp;|&nbsp; <span style='color:#7a8fa8;'>By Archana Tatavarthi</span></div>
   <div class='amz-badge'>CATEGORY INTELLIGENCE · MARCH 2026</div>
 </div>
 """, unsafe_allow_html=True)
